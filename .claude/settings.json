@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Webflow__*",
+      "mcp__OpenSEO__*",
+      "Edit",
+      "Write",
+      "Bash"
+    ]
+  }
+}
