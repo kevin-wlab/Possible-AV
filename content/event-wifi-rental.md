@@ -4,7 +4,7 @@
 >
 > **给团队的说明**
 > - 价格不公开，全部走定制报价。
-> - 页面不列具体型号，重点讲我们能做什么。型号留给报价单和现场方案。
+> - 页面重点讲我们能做什么，只列 6 款代表型号作为背书。完整型号留给报价单和现场方案。上线前请确认这 6 款都有库存。
 > - "100,000+ devices connected" 按 100+ 场活动的累计设备数来写。
 > - 还剩一处 `[ ]` 要填：提前预订周数（见 FAQ）。单场峰值是可选项。
 > - `/event-wifi-rental-nyc` 是重复页面，请 301 跳转到 `/nyc/event-wifi-rental`。
@@ -95,6 +95,17 @@ The same system runs security cameras for overnight gear and crowd monitoring, d
 
 **Watch it live.**
 A real-time dashboard shows every device and every network. We spot problems and fix them before guests notice, on-site or remotely.
+
+### Some of the gear we deploy
+
+- **UniFi Dream Machine Pro Max.** The gateway and security brain of the network.
+- **UniFi U7 Pro Max.** WiFi 7 access points for packed rooms.
+- **UniFi U7 Outdoor.** Weatherproof coverage for rooftops, parks and tents.
+- **UniFi Pro Max PoE switches.** Power and connect every access point, camera and screen.
+- **UniFi Building-to-Building Bridge.** Wireless links across streets and lots.
+- **Starlink + UniFi 5G Max.** Internet anywhere, with automatic backup.
+
+And the rest of the UniFi lineup, sized to your event.
 
 ---
 
