@@ -4,8 +4,9 @@
 >
 > **给团队的说明**
 > - 价格不公开，全部走定制报价。
-> - 型号清单上线前请和库存核对一遍，确保列出的型号都是真实可租的。删掉没有的，补上漏掉的。
-> - 还剩两处 `[ ]` 要填：设备数口径（见 Proof strip）和提前预订周数（见 FAQ）。
+> - 页面不列具体型号，重点讲我们能做什么。型号留给报价单和现场方案。
+> - "100,000+ devices connected" 按 100+ 场活动的累计设备数来写。
+> - 还剩一处 `[ ]` 要填：提前预订周数（见 FAQ）。单场峰值是可选项。
 > - `/event-wifi-rental-nyc` 是重复页面，请 301 跳转到 `/nyc/event-wifi-rental`。
 
 ---
@@ -24,9 +25,11 @@
 
 Venue-wide WiFi built for events, running on our own UniFi equipment. We bring internet anywhere with Starlink and 5G. Guests get a branded login page. Your livestream, ticket scanners and payment terminals each get a separate network. Our techs work on-site or monitor remotely. Rent it for a single day, or have us install it permanently.
 
-[Get a Custom WiFi Quote] [See What's in the Kit ↓]
+[Get a Custom WiFi Quote] [See What We Can Do ↓]
 
-Proof strip: **100+ events networked** · **100,000+ devices connected** `[确认口径：单场峰值同时在线，还是累计？如果是单场峰值，改成 "100,000+ devices online at once"]` · **On-site or remote support**
+Proof strip: **100+ events networked** · **100,000+ devices connected** · **On-site or remote support**
+
+`[可选：补一条最大展会的单场峰值，比如 "X,000 devices at a single show"，数字从 UniFi 后台的 Peak clients 查]`
 
 ---
 
@@ -62,47 +65,36 @@ No usable internet at the venue? We bring our own.
 
 ---
 
-## What's in the kit: the full UniFi stack
+## What we can do
 
-Everything is UniFi and managed from one dashboard, so we can watch and adjust the whole network live, on-site or remotely.
+We own a full UniFi enterprise inventory, from small portable kits to convention-scale networks. Everything runs on one system that we monitor and adjust live.
 
-### 1. Gateways & security
-- UniFi Dream Machine Pro / Pro Max / SE
-- UniFi Cloud Gateway Ultra / Max / Fiber
-- UniFi Next-Generation Gateway Enterprise (UXG-Enterprise) and Enterprise Fortress Gateway for the largest events
-- UniFi Express for small, portable setups
-- Firewall, threat filtering, content filtering, and bandwidth limits per network
+**Cover any space.**
+Ballrooms, convention halls, rooftops, parks, tents, or several buildings at once. Guests move around the whole site without dropping the connection.
 
-### 2. Internet uplinks
-- Starlink (Standard / Mini)
-- UniFi 5G Max and U-LTE-Pro for 5G / LTE internet and failover
+**Handle the crowd.**
+Networks designed for the moment everyone connects at once: the keynote, the doors opening, the product reveal. Not the quiet hour before.
 
-### 3. WiFi access points
-- **High-density indoor:** U7 Pro, U7 Pro Max, U7 Pro XG, U6 Enterprise
-- **Large crowds & halls:** Enterprise WiFi 7 access points (E7 series)
-- **Walls & hotel-style rooms:** U7 Pro Wall
-- **Outdoor & tents:** U7 Outdoor, U6 Mesh, UniFi Swiss Army Knife Ultra (UK-Ultra)
-- **Long range & quick drop-in:** U7 Long-Range, U7 Lite
-- Seamless roaming between access points across the whole venue
+**Keep the critical things running.**
+Livestream, AV, payment terminals and ticket scanners get their own protected networks and priority, so guest traffic can never take them down.
 
-### 4. Switching & wired connections
-- **PoE switches:** USW Pro Max 24 / 48 PoE, USW Pro 24 / 48 PoE, USW Enterprise 24 PoE
-- **Backbone & fiber:** USW Aggregation, USW Pro Aggregation
-- **Compact & on-stage:** USW Flex, USW Flex Mini, USW Ultra
-- Wired connections for presenter laptops, livestream encoders, media servers and booths
+**Wire what can't fail.**
+Hard-wired connections for the stage, presenter laptops, livestream encoders, media servers and exhibitor booths.
 
-### 5. Wireless bridges
-- UniFi Building-to-Building Bridge (UBB / UBB-XG) to carry the network across a street, a parking lot or between tents, with no cable to run
-- UniFi Device Bridge to connect hard-to-reach devices wirelessly
+**Connect across distances.**
+Wireless links carry the network across a street, a parking lot or between tents, with no cable to run.
 
-### 6. Branded guest login page (captive portal)
-See the section below.
+**Put your brand on the WiFi.**
+A branded login page with your terms, sign-up and redirect. See below.
 
-### 7. Cameras, doors, screens & phones
-- **UniFi Protect cameras** (G5 Bullet, G5 Turret Ultra, G5 PTZ, AI 360, G4 Instant) with UNVR recording. Temporary security for gear overnight, crowd monitoring, and remote viewing for producers.
-- **UniFi Access** (Access Hub, G2 Pro readers, Intercom). Door access for back-of-house, green rooms and equipment storage.
-- **UniFi Connect displays.** Digital signage and wayfinding screens on the same network.
-- **UniFi Talk** (Touch / Flex phones). Temporary phone lines for the box office or production office.
+**Lock it down.**
+A firewall, threat and content filtering, and speed limits per network. Guests can't see staff devices, and staff devices can't see payment systems.
+
+**Secure the site, too.**
+The same system runs security cameras for overnight gear and crowd monitoring, door access for back-of-house and storage, digital signage and wayfinding screens, and temporary phone lines for the box office or production office.
+
+**Watch it live.**
+A real-time dashboard shows every device and every network. We spot problems and fix them before guests notice, on-site or remotely.
 
 ---
 
